@@ -35,9 +35,9 @@ Ave は Avenue、Blvd は Boulevard の略です。USPSの標準略記もそれ�
 
 [ave;new](https://www.avenew.jp/)ではありません
 
-AvenueはStreetと垂直に交わる通り（？？？）のことがあるそうです。
+AvenueとStreetが垂直に交わる、という考え方もあるそうです（？？？）。
 
-Wikipediaを見るとさらに意味のわからない記述が。
+[Wikipediaを見ると](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B4%E3%82%A7%E3%83%8B%E3%83%A5%E3%83%BC)さらに意味のわからない記述が。
 
 都市によっては「Street」と「Avenue」を方角で使い分けることがあるそうです。マンハッタンでは南北がAvenueで東西がStreet、デンバーではその逆とのこと。街によって違うんですね。
 
