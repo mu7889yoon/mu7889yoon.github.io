@@ -25,29 +25,37 @@ title: 'Ave, Blvdってなんぞ？'
 
 ## Ave と Blvd
 
-Ave は Avenue、Blvd は Boulevard の略です。USPSの標準略記もそれぞれ AVE / BLVD でした（[USPSの一覧](https://pe.usps.com/text/pub28/pub28apc_002.htm)）。
+Ave は Avenue、Blvd は Boulevard の略です。
 
 ってAvenue と Boulevard ってなんやいね
 
-### Ave (Avenue)
+### Ave(Avenue)
 
 ではまず、Avenueから。
 
 [ave;new](https://www.avenew.jp/)ではありません
 
-AvenueとStreetが垂直に交わる、という考え方もあるそうです（？？？）。
+Avenueは垂直に交わる通り（？？？）だそうです。
 
-[Wikipediaを見ると](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B4%E3%82%A7%E3%83%8B%E3%83%A5%E3%83%BC)さらに意味のわからない記述が。
+Wikipediaを見るとさらに意味のわからない記述が
 
-都市によっては「Street」と「Avenue」を方角で使い分けることがあるそうです。マンハッタンでは南北がAvenueで東西がStreet、デンバーではその逆とのこと。街によって違うんですね。
+> なお「ストリート」と「アヴェニュー」はその概念上、直交していることが多いことから、最近ではそれらの使い分けを方角に応じて行っている都市もある。 例えばニューヨークのマンハッタンでは、南北の通りを「アヴェニュー」、東西の通りを「ストリート」としていたり、デンバーでは逆に南北を「ストリート」、東西を「アヴェニュー」としている[
 
-ということで、[ラスベガスのマップ](https://www.google.com/maps/place/%E3%83%8D%E3%83%90%E3%83%80%E5%B7%9E+%E3%83%A9%E3%82%B9%E3%83%99%E3%82%AC%E3%82%B9/@36.1251645,-115.3398108,11z/data=!3m1!4b1!4m6!3m5!1s0x80beb782a4f57dd1:0x3accd5e6d5b379a3!8m2!3d36.171563!4d-115.1391009!16zL20vMGN2M3c?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D)も見てみてください。地図で見る限り、ラスベガスは南北が「Street」、東西が「Avenue」になっているようです。
+[アヴェニュー - Wikipedia](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B4%E3%82%A7%E3%83%8B%E3%83%A5%E3%83%BC)
 
-### Blvd (Boulevard)
+ということで、[ラスベガスのマップ](https://www.google.com/maps/place/%E3%83%8D%E3%83%90%E3%83%80%E5%B7%9E+%E3%83%A9%E3%82%B9%E3%83%99%E3%82%AC%E3%82%B9/@36.1251645,-115.3398108,11z/data=!3m1!4b1!4m6!3m5!1s0x80beb782a4f57dd1:0x3accd5e6d5b379a3!8m2!3d36.171563!4d-115.1391009!16zL20vMGN2M3c?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D)を見てみてください。ラスベガスは南北を「ストリート」、東西を「アヴェニュー」としているようです。
+
+[ラスベガス - Google マップ](https://www.google.com/maps/place/%E3%83%8D%E3%83%90%E3%83%80%E5%B7%9E+%E3%83%A9%E3%82%B9%E3%83%99%E3%82%AC%E3%82%B9/@36.1251645,-115.3398108,11z/data=!3m1!4b1!4m6!3m5!1s0x80beb782a4f57dd1:0x3accd5e6d5b379a3!8m2!3d36.171563!4d-115.1391009!16zL20vMGN2M3c?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D)
+
+### Blvd(Boulevard)
 
 今回もWikipediaに頼ります。
 
-[ブールバール - Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%BC%E3%83%AB%E3%83%90%E3%83%BC%E3%83%AB)によると、幅が広く、中央に植栽などの分離帯がある道路。住宅街や商業エリアを抜ける通過交通を流す役割もあるそうです。
+> 幅の広い道路で、道路の中央に植栽などの中央分離帯が設けられている。住宅街や商業エリアから通過交通を誘導する用途の道路である。
+
+とのこと、
+
+[ブールバール - Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%BC%E3%83%AB%E3%83%90%E3%83%BC%E3%83%AB)
 
 他にも、Rd、Drなど色々あることがわかりました。
 
