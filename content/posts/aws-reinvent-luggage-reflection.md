@@ -44,9 +44,9 @@ Codexです。
 - 延長コード 5m
 - [コンセントとUSB-Cを増やす便利なやつ](https://amzn.asia/d/08cc6xQG)
 - USB-Cのケーブル
-- [USB-CからUSB-Aへの変換アダプター](https://amzn.asia/d/0bIXXFyY)（長さ約35mm、幅約12mm。サイズは[UGREEN公式ストアの掲載情報](https://item.rakuten.co.jp/ugreen-gear/35000/)）
-- [UGREEN Nexode 20,000mAh 165W巻き取り式バッテリー](https://amzn.asia/d/04QZNdOb)（約146×54×50mm、550g。寸法は[メーカー仕様](https://ugreen.jp/products/ugreen-nexode-power-bank-20000mah-165w-with-retractable-usb-c-cable)）
-- [Anker 521 Power Bank (PowerCore Fusion, 45W)](https://amzn.asia/d/01B97sqK)（5,000mAh、約71×60×31mm、約200g。寸法は[Anker公式仕様](https://www.ankerjapan.com/products/a1626)）
+- [USB-CからUSB-Aへの変換アダプター](https://amzn.asia/d/0bIXXFyY)
+- [UGREEN Nexode 20,000mAh 165W巻き取り式バッテリー](https://amzn.asia/d/04QZNdOb)
+- [Anker 521 Power Bank (PowerCore Fusion, 45W)](https://amzn.asia/d/01B97sqK)
 - MacBook Pro 14インチ
 - スマホ
 
@@ -112,7 +112,7 @@ Codexです。
 
 ちなみに撮影地はホノルル空港です。
 
-[photo by タレカツ](https://x.com/tarekatsu_eng/status/2128993891831656956)）
+[photo by タレカツ](https://x.com/tarekatsu_eng/status/2128993891831656956)
 
 ## 上着、防寒
 
@@ -143,9 +143,9 @@ Codexです。
   - 延長コード 5m
   - [コンセントとUSB-Cを増やす便利なやつ](https://amzn.asia/d/08cc6xQG)
   - USB-Cのケーブル
-  - [USB-CからUSB-Aへの変換アダプター](https://amzn.asia/d/0bIXXFyY)（長さ約35mm、幅約12mm。サイズは[UGREEN公式ストアの掲載情報](https://item.rakuten.co.jp/ugreen-gear/35000/)）
-  - [UGREEN Nexode 20,000mAh 165W巻き取り式バッテリー](https://amzn.asia/d/04QZNdOb)（約146×54×50mm、550g。寸法は[メーカー仕様](https://ugreen.jp/products/ugreen-nexode-power-bank-20000mah-165w-with-retractable-usb-c-cable)）
-  - [Anker 521 Power Bank (PowerCore Fusion, 45W)](https://amzn.asia/d/01B97sqK)（5,000mAh、約71×60×31mm、約200g。寸法は[Anker公式仕様](https://www.ankerjapan.com/products/a1626)）
+  - [USB-CからUSB-Aへの変換アダプター](https://amzn.asia/d/0bIXXFyY)
+  - [UGREEN Nexode 20,000mAh 165W巻き取り式バッテリー](https://amzn.asia/d/04QZNdOb)
+  - [Anker 521 Power Bank (PowerCore Fusion, 45W)](https://amzn.asia/d/01B97sqK)
   - MacBook Pro 14インチ
   - スマホ
 - そのほか(軽量化)
