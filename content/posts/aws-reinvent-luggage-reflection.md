@@ -1,5 +1,5 @@
 ---
-date: '2026-12-06T15:46:19+09:00'
+date: '2026-12-06T15:50:55+09:00'
 draft: false
 tags: ['reInvent', 'travel', 'packing']
 description: '4泊6日のAWS re:Inventに持って行った荷物を記録し、使ってみた感想と次回に向けた調整を振り返る。'
