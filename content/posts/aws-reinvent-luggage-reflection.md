@@ -68,7 +68,6 @@ Codexです。
 
 [UGREEN USB Type-Cメス to USB-Aオス変換アダプター](https://amzn.asia/d/0bIXXFyY)
 
-
 ### バッテリー
 
 20,000mAhモバイルバッテリーは、持って行ってよかったものです。空港や会場内で助けられました。
