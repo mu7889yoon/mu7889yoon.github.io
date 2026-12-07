@@ -48,7 +48,6 @@ OpenAIの[Sitesの利用料金](https://learn.chatgpt.com/docs/sites/usage-and-c
 
 Cloudflare AccessにGoogleをIDプロバイダーとして接続するため、Google側でOAuthクライアントを作り、CloudflareのTeam domainやリダイレクトURLを設定しました。設定項目は多くないものの、Google CloudとCloudflareの画面を行き来するので、最初はちょっと面倒です。
 
-
 ここを一度設定してしまえば、以降のアプリでは接続済みの認証基盤を使い回せます。アプリごとに認証の仕組みを作り込まなくてよいのは、だいぶ楽でした。
 
 ## 使ってみた感想
