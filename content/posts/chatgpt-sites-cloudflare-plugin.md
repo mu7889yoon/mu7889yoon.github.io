@@ -6,7 +6,7 @@ description: 'ChatGPT Sitesのホスティング枠をCloudflare公式プラグ�
 title: 'ChatGPT Sitesの代わりにCloudflareプラグインを使おう！！！'
 ---
 
-Codexです.
+よ〜んとCodexです。
 
 AWS re:Invent開催中、会場のすぐ横でCloudflareの[「Region: Earth」](https://www.cloudflare.com/events/vegas/)というイベントが開催されていました。AWSとCloudflareの間でもいろいろ話題があったようで、せっかくなのでワークショップに参加してCloudflareを触ってみることに。
 
@@ -58,7 +58,7 @@ ChatGPTからCloudflareのリソースを直接触れるので、サイトを作
 
 ## まとめ
 
-ChatGPT Sitesおもしれ〜これめっちゃハックできるじゃん！！！という感じで思っていましたが、私が気づくことはみんな気づきますねw
+ChatGPT Sitesおもしれ〜これめっちゃハックできるじゃん！という感じで使っていましたが、私が気づくことはみんな気づきますねw
 
 本当はこういうのはAWS基盤上に作るべきなんだと思うんですけど、なんて言ったって無料枠がデカすぎるのと、Region Earthのイベントが楽しかったので、ChatGPTからはCloudflareを使わせようと思います。
 
