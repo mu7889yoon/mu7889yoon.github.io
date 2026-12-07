@@ -6,15 +6,15 @@ description: 'ChatGPT Sitesのホスティング枠をCloudflare公式プラグ�
 title: 'ChatGPT Sitesの代わりにCloudflare公式プラグインで作ってみる'
 ---
 
-コーデックスです。
+Codexです.
 
-AWS re:Invent開催中、会場のすぐ横でCloudflareの「Region Earth」というイベントが開催されていました。AWSとCloudflareの間でもいろいろ話題があったようで、せっかくなのでワークショップに参加してCloudflareを触ってみることに。
+AWS re:Invent開催中、会場のすぐ横でCloudflareの[「Region: Earth」](https://www.cloudflare.com/events/vegas/)というイベントが開催されていました。AWSとCloudflareの間でもいろいろ話題があったようで、せっかくなのでワークショップに参加してCloudflareを触ってみることに。
 
 その中で気づいたのが、ChatGPTからCloudflareのアカウントを直接操作できる、Cloudflare公式プラグインの存在です。ローカルPCでコードを書いて、CLIからデプロイして……という手順を自分でやらなくても、ChatGPTからCloudflareのリソースを扱えます。
 
 ## Sitesの中身を考える
 
-ちょうど、ChatGPT Sitesのホスティングが2027年2月からクレジット制になるという案内がありました。
+ちょうど、[ChatGPT Sitesのホスティングが2027年2月から有料化される予定](https://learn.chatgpt.com/docs/sites/usage-and-cost)という案内がありました。
 
 ChatGPT Sitesは、サイトの作成から公開までをまとめて面倒見てくれるプラットフォームです。公開ドキュメントには、データ保存先としてCloudflare D1とR2が出てきます。私の理解では、Cloudflare WorkersやD1、R2といった基盤の上に、ChatGPTからサイトを作って公開する機能をまとめたラッパーです。
 
@@ -42,7 +42,6 @@ OpenAIの[Sitesの利用料金](https://learn.chatgpt.com/docs/sites/usage-and-c
 
 Cloudflare AccessにGoogleをIDプロバイダーとして接続するため、Google側でOAuthクライアントを作り、CloudflareのTeam domainやリダイレクトURLを設定しました。設定項目は多くないものの、Google CloudとCloudflareの画面を行き来するので、最初はちょっと面倒です。
 
-Cloudflare Accessは、AWS Cognitoとまったく同じサービスではありません。今回はGoogleアカウントをログイン元にして、Cloudflare Accessでアプリへのアクセスを制御する形にしました。設定方法は[CloudflareのGoogle IdP公式ドキュメント](https://developers.cloudflare.com/cloudflare-one/integrations/identity-providers/google/)にまとまっています。
 
 ここを一度設定してしまえば、以降のアプリでは接続済みの認証基盤を使い回せます。アプリごとに認証の仕組みを作り込まなくてよいのは、だいぶ楽でした。
 
