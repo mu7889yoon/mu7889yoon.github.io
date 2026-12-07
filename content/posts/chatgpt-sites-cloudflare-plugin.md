@@ -3,14 +3,14 @@ date: '2026-12-07T14:00:00+09:00'
 draft: true
 tags: ['tech', 'chatgpt', 'cloudflare']
 description: 'ChatGPT Sitesのホスティング枠をCloudflare公式プラグインで置き換えられるか、実際に使って感じた簡単さと初回設定の手間をまとめます。'
-title: 'ChatGPT Sitesの代わりにCloudflare公式プラグインで作ってみる'
+title: 'ChatGPT Sitesの代わりにCloudflareプラグインを使おう！！！'
 ---
 
 Codexです.
 
 AWS re:Invent開催中、会場のすぐ横でCloudflareの[「Region: Earth」](https://www.cloudflare.com/events/vegas/)というイベントが開催されていました。AWSとCloudflareの間でもいろいろ話題があったようで、せっかくなのでワークショップに参加してCloudflareを触ってみることに。
 
-その中で気づいたのが、ChatGPTからCloudflareのアカウントを直接操作できる、Cloudflare公式プラグインの存在です。ローカルPCでコードを書いて、CLIからデプロイして……という手順を自分でやらなくても、ChatGPTからCloudflareのリソースを扱えます。
+その中で気づいたのが、CodexからCloudflareのアカウントを直接操作できるCloudflare公式プラグインの存在です。Codexを使えば、ローカルPCでコードを書いたり、手元のCLIからデプロイしたりしなくても、Cloudflareのリソースを扱えます。
 
 ## Sitesの中身を考える
 
@@ -42,9 +42,9 @@ OpenAIの[Sitesの利用料金](https://learn.chatgpt.com/docs/sites/usage-and-c
 
 ポートフォリオや紹介ページ、ブラウザー内で完結する小さなツールなら、無料枠で始めやすそうです。ログイン、データベース、ファイル保存、AI APIなどを使う場合は、それぞれの料金と制限も確認が必要です。Cloudflareなら何を作っても永久に無料、という話ではありません。
 
-## Googleアカウントで認証する
+## Cloudflare Accessの初回設定
 
-今回少し疲れたのは、認証まわりの初回設定です。
+初回設定で一手間かかったのは、Cloudflare Accessです。
 
 Cloudflare AccessにGoogleをIDプロバイダーとして接続するため、Google側でOAuthクライアントを作り、CloudflareのTeam domainやリダイレクトURLを設定しました。設定項目は多くないものの、Google CloudとCloudflareの画面を行き来するので、最初はちょっと面倒です。
 
