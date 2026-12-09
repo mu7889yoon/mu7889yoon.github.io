@@ -59,19 +59,23 @@ title: '2026年の振り返り'
 
 ### 1月
 
-- AWS CDKにPRを提出し、コントリビュートについて記事を書いた
 - 母校で登壇
-- re:Invent re:CapやAWS Community Builders Meetupで登壇し、statelyを紹介
+- re:Invent re:CapやAWS Community Builders Meetupで登壇した。
+  - 登壇慣れをしてきた時期、関西圏を一回飛び出してみ酔うと思い始める
+- JAWS DAYS 2026 実行委員にお声がけをいただき、参画した。
 
 ### 2月
 
 - JAWS-UG茨城、神戸、京都などで登壇
+  - 1月のとき、関西を飛び出そうということで、茨城支部へ
+    - 茨城楽しすぎたし、関東や茨城のメンバーとたくさん話して交流した。
 - Japan AWS Jr. Champions Tech Ignite、中之島会第4回を開催
 
 ### 3月
 
 - JAWS DAYS 2026に参加
-- AWS麻雀v2を公開
+  - AWS麻雀v2を公開
+    - こんなに人集まるんだ、レベルでびっくりした。
 - 『AWSではじめるMCP実践ガイド』の出版記念イベントで登壇
 
 ### 4月
@@ -79,6 +83,11 @@ title: '2026年の振り返り'
 - JAWS-UG沖縄でAgentCoreのハンズオンに参加
 - PHP 5.3から8.5へのモダナイズをAWS Transform CustomとKiroで試した
 - Jr. ChampionsのLast Meetupに参加
+- ここら辺で新しいスタイルの案件に加わることとなり、適性を感じ始める。
+  - ちょっとだけ転職を考え始める
+- JAWS SONIC実行委員になった
+  - 深夜帯のネタ出しをめっちゃしていてたら企画班になった
+    - 単同番組(？)セッションをもてて幸せ
 
 ### 5月
 
@@ -89,6 +98,7 @@ title: '2026年の振り返り'
 
 - AWS Serverless Application Repositoryを試す
 - AWS Summit Japanの振り返りや学校での登壇
+- AWS Summit Japanで様々な出会いがあり、転職を後押しされた
 - AWS麻雀の活動が広がった
 
 ### 7月
@@ -111,6 +121,7 @@ title: '2026年の振り返り'
 
 - 社内登壇とAWS Community Builders Meetup Kyushu
 - 仕事の区切りと転職に向けた準備
+- 結婚もした
 
 ### 11月
 
