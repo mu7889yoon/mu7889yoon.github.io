@@ -68,11 +68,11 @@ title: '2026年の振り返り'
 
 ### 1月
 
-- ECSの記事がバズる
+- [ECSの記事](/posts/alb-less-ecs/)がバズる
 - 母校で登壇
 - 結婚に向けて本腰を入れ始める
-- re:Invent re:CapやAWS Community Builders Meetupで登壇した。
-  - 登壇慣れをしてきた時期、関西圏を一回飛び出してみ酔うと思い始める
+- [re:Invent re:Cap](https://speakerdeck.com/mu7889yoon/aws-neuronzhou-bian-nore-cap-d61be572-47a9-4974-a3d6-c1b14efee75c)やAWS Community Builders Meetupで登壇した。
+  - 登壇慣れをしてきた時期、関西圏を一回飛び出してみようと思い始める
 - JAWS DAYS 2026 実行委員にお声がけをいただき、参画した。
 - レギュラーイベントの音ジェネに参加、VJはやったっけな…
 
@@ -80,24 +80,24 @@ title: '2026年の振り返り'
 
 - claude opus 4.6リリース
   - ゲームが変わると判断し、少し転職に向けて動き出した。
-- JAWS-UG茨城、神戸、京都などで登壇
+- [JAWS-UG茨城](https://www.seeds-std.co.jp/blog/creators/presented-at-jaws-Ibaraki-cdk/)、神戸、京都などで登壇
   - 1月のとき、関西を飛び出そうということで、茨城支部へ
     - 茨城楽しすぎたし、関東や茨城のメンバーとたくさん話して交流した。
 - Japan AWS Jr. Champions Tech Ignite、中之島会第4回を開催
 - 茨城支部での登壇のついでに、カミナリの聖地を巡った
-  - その時のブログ
+  - [つくば・潮来・鉾田に行ってきたよ](/posts/tour-de-ibaraki/)
 - 京都の南の方でめちゃくちゃ雪が降って、車がスリップした
   - 怖すぎた
 
 ### 3月
 
 - JAWS DAYS 2026に参加
-  - AWS麻雀v2を公開
+  - [AWS麻雀v2](/tools/aws-mahjong-v2/)を公開
     - こんなに人集まるんだ、レベルでびっくりした。
-- 『AWSではじめるMCP実践ガイド』の出版記念イベントで登壇
+- [『AWSではじめるMCP実践ガイド』の出版記念イベント](https://kinto-technologies.connpass.com/event/386413/)で登壇
 - 初めてジムニー乗った、めっちゃ満足して買うのやめた
 - インターネットが無くなって大変だった、私はインターネットがないと何もできない
-  - その時の記事
+  - [光回線が切れた日の記事](/posts/the-day-fiber-optic-line-was-cut/)
 
 ### 4月
 
@@ -136,7 +136,7 @@ title: '2026年の振り返り'
 ### 7月
 
 - JAWS福井行った
-- AWS Summit Japanの振り返りやAWS CDK Conference Japanで登壇・発信
+- AWS Summit Japanの振り返りや[AWS CDK Conference Japan](https://www.seeds-std.co.jp/blog/creators/2026-07-22-3a5726ec-d8cd-800d-b22f-fc21eb4a05dd/)で登壇・発信
 - フィジカルAIや、Terraform標準の組織でAWS CDKを使う方法を発信
 - 車のバッテリーが上がって初JAF、オルタネーターを動かすためにひぃひぃ頑張りながらそのまま車工場へ
 - 名古屋でAWS麻雀へ
@@ -153,31 +153,31 @@ title: '2026年の振り返り'
 
 ### 9月
 
-- JAWS SONIC 2026に実行委員として参加
-- ServerlessDays Tokyo 2026でJSONataとStep Functionsについて登壇
+- [JAWS SONIC 2026に実行委員として参加](https://www.seeds-std.co.jp/blog/creators/2026-09-07-3d4726ec-d8cd-80f0-9903-f0baedceb9db/)
+- [ServerlessDays Tokyo 2026でJSONataとStep Functionsについて登壇](https://www.seeds-std.co.jp/blog/creators/2026-09-24-3e6726ec-d8cd-8051-b634-cd2227ee223a/)
 - Amazon Quick & Kiro Festivalで登壇
 
 ### 10月
 
-- 社内登壇とAWS Community Builders Meetup Kyushu
-- 仕事の区切りと転職に向けた準備
+- 社内登壇と[AWS Community Builders Meetup Kyushu](/posts/tokyo-fukuoka-sapporo-trip/)
+- 仕事の区切りと[転職に向けた準備](/posts/resignation-and-next-challenge/)
 - 結婚もした
 
 ### 11月
 
-- JAWS FESTA 2026 in AKITAに実行委員として参加し、AWS麻雀大会にも関わった
+- [JAWS FESTA 2026 in AKITA](https://jawsfesta2026.jaws-ug.jp/)に実行委員として参加し、[AWS麻雀大会](https://jawsfesta2026.jaws-ug.jp/omatsuri)にも関わった
 - Architecture ConferenceやNeuron re:Capにも参加
 - re:Inventの事前勉強会や中之島会第7回を開催
 
 ### 12月
 
-- AWS Community Builderとしてre:Invent 2026に参加
+- AWS Community Builderとして[re:Invent 2026](https://reinvent.awsevents.com/)に参加
 - All Builders Welcome Grantで参加できたこと、現地で出会った人やセッションから得た刺激
 - Cloudflareのイベントにも参加
 
 ## 活動ログの数字
 
-output.jsonlに記録された11月17日までの件数です。同じイベントが複数カテゴリに記録される場合があるため、実際の登壇数や活動数とは分けて扱います。
+[output.jsonl](https://github.com/mu7889yoon/mu7889yoon.github.io/blob/main/static/data/output.jsonl)に記録された11月17日までの件数です。同じイベントが複数カテゴリに記録される場合があるため、実際の登壇数や活動数とは分けて扱います。
 
 | 種別 | 記録件数 |
 | --- | ---: |
