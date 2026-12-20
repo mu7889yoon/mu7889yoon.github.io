@@ -116,8 +116,10 @@ title: '2026年の振り返り'
 - Jr. ChampionsのLast Meetupに参加
   - アウトプット頑張ったでしょうでアワード
     - <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ありがとうございます！！！
- #2025Japan_AWS_Jr_Champions https://t.co/TwdIp2AeZy</p>&mdash; ふくち (@har1101mony) <a href="https://x.com/har1101mony/status/2045100951737172238?ref_src=twsrc%5Etfw">April 17, 2026</a></blockquote>
+
+ #2025Japan_AWS_Jr_Champions <https://t.co/TwdIp2AeZy></p>&mdash; ふくち (@har1101mony) <a href="https://x.com/har1101mony/status/2045100951737172238?ref_src=twsrc%5Etfw">April 17, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
 - 次の日、[JAWS-UG横浜 #100 祝・第100回スペシャル](https://jawsug-yokohama.connpass.com/event/386995/)で朝から走る
   - さらに次の日、神戸でJAWS SONICの動画の撮影へ
 - 新しいスタイルのプロジェクトに就き適性を感じ始める。
@@ -212,7 +214,6 @@ xychart-beta
     y-axis "泊数" 0 --> 15
     bar [14, 6, 5, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1]
 ```
-
 
 [output.jsonl](https://github.com/mu7889yoon/mu7889yoon.github.io/blob/main/static/data/output.jsonl)に記録された11月17日までの件数です。同じイベントが複数カテゴリに記録される場合があるため、実際の登壇数や活動数とは分けて扱います。
 
