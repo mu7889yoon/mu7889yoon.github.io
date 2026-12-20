@@ -14,6 +14,7 @@ title: '2026年の振り返り'
 
 - 2026年を一言で表すと何だったか
   - 交流の定着と新たな交流、人と人を繋げた年、私自身もプライベートも仕事もキッチリ形にした年だった。
+  - 色々
 - 結婚と転職、AWS re:Invent参加という大きな出来事
 - 目標を数で追うことの良さと、数だけを目標にした失敗
 
@@ -68,82 +69,103 @@ title: '2026年の振り返り'
 
 ### 1月
 
-- [ECSの記事](/posts/alb-less-ecs/)がバズる
+- [ECSをALBなしでお得に使いたいやん？](/posts/alb-less-ecs/)がバズる
+  - やっぱり、自分の中で留めておくのって良くなかったなと反省
 - 母校で登壇
 - 結婚に向けて本腰を入れ始める
-- [re:Invent re:Cap](https://speakerdeck.com/mu7889yoon/aws-neuronzhou-bian-nore-cap-d61be572-47a9-4974-a3d6-c1b14efee75c)やAWS Community Builders Meetupで登壇した。
-  - 登壇慣れをしてきた時期、関西圏を一回飛び出してみようと思い始める
+- [JAWS-UG大阪 re:Invent re:Cap LT大会 UFOが来たら強制終了 - connpass](https://jawsugosaka.connpass.com/event/378770/)で登壇
+  - [AWS Neuron周辺のre:Cap](https://speakerdeck.com/mu7889yoon/aws-neuronzhou-bian-nore-cap-d61be572-47a9-4974-a3d6-c1b14efee75c)
+  - UFOは来なかった😌
+  - 登壇慣れをしてきた時期、関西を飛び出してみようと思い始める
 - JAWS DAYS 2026 実行委員にお声がけをいただき、参画した。
-- レギュラーイベントの音ジェネに参加、VJはやったっけな…
 
 ### 2月
 
 - claude opus 4.6リリース
-  - ゲームが変わると判断し、少し転職に向けて動き出した。
-- [JAWS-UG茨城](https://www.seeds-std.co.jp/blog/creators/presented-at-jaws-Ibaraki-cdk/)、神戸、京都などで登壇
-  - 1月のとき、関西を飛び出そうということで、茨城支部へ
-    - 茨城楽しすぎたし、関東や茨城のメンバーとたくさん話して交流した。
+  - ゲームチェンジが起きると知覚し、転職に向けて動き出した
+- [JAWS-UG 茨城 #11 CDK支部コラボ回 - connpass](https://jawsug-ibaraki.connpass.com/event/379428/)
+  - 関西を飛び出そうということで、茨城支部へ
+    - 茨城楽しすぎたし、関東や茨城のメンバーとたくさん話して交流した
+      - 色々な出会いがあり、後々助けられたり助かったり...
+  - 茨城支部での登壇のついでに、カミナリの聖地を巡った
+    - [つくば・潮来・鉾田に行ってきたよ](/posts/tour-de-ibaraki/)
+- ジュニチャン任期もあと僅か、後悔しないように関東でもイベントを共催してみたり
 - Japan AWS Jr. Champions Tech Ignite、中之島会第4回を開催
-- 茨城支部での登壇のついでに、カミナリの聖地を巡った
-  - [つくば・潮来・鉾田に行ってきたよ](/posts/tour-de-ibaraki/)
-- 京都の南の方でめちゃくちゃ雪が降って、車がスリップした
+- 京都の南の方で有り得ないぐらい雪が降って、車がスリップした
   - 怖すぎた
 
 ### 3月
 
+- AWS Community Builders Dev-toolsになった
 - JAWS DAYS 2026に参加
   - [AWS麻雀v2](/tools/aws-mahjong-v2/)を公開
     - こんなに人集まるんだ、レベルでびっくりした。
 - [『AWSではじめるMCP実践ガイド』の出版記念イベント](https://kinto-technologies.connpass.com/event/386413/)で登壇
+  - 登壇していたことで後々（今年はこういうのが多いです）
+- [AWS 若手LT大会 #3](https://to-be-jr-champions.connpass.com/event/384067/)
+  - 茨城での出会いによりこのイベントに関わることができた
 - 初めてジムニー乗った、めっちゃ満足して買うのやめた
 - インターネットが無くなって大変だった、私はインターネットがないと何もできない
   - [光回線が切れた日の記事](/posts/the-day-fiber-optic-line-was-cut/)
 
 ### 4月
 
-- JAWS-UG沖縄でAgentCoreのハンズオンに参加
-- PHP 5.3から8.5へのモダナイズをAWS Transform CustomとKiroで試した
-- Jr. ChampionsのLast Meetupに参加
-  - アウトプット頑張ったでしょうでアワード
-- 次の日横浜支部で朝から走る、次の日は神戸であの動画の撮影へ
-- ここら辺で新しいスタイルの案件に加わることとなり、適性を感じ始める。
-  - ちょっとだけ転職を考え始める
-- 初めてPHP勉強会へ潜入、視座が広がった
-- 沖縄は一軒家を丸々貸し切って楽しい夜（すぐ寝たけど）を過ごした
-- 帰った日にまた勉強会は行くなど、ベースバイタルが戻ってきた
 - JAWS SONIC実行委員になった
   - 深夜帯のネタ出しをめっちゃしていてたら企画班になった
     - 単同番組(？)セッションをもてて幸せ
+- Jr. ChampionsのLast Meetupに参加
+  - アウトプット頑張ったでしょうでアワード
+    - <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ありがとうございます！！！
+ #2025Japan_AWS_Jr_Champions https://t.co/TwdIp2AeZy</p>&mdash; ふくち (@har1101mony) <a href="https://x.com/har1101mony/status/2045100951737172238?ref_src=twsrc%5Etfw">April 17, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+- 次の日、[JAWS-UG横浜 #100 祝・第100回スペシャル](https://jawsug-yokohama.connpass.com/event/386995/)で朝から走る
+  - さらに次の日、神戸でJAWS SONICの動画の撮影へ
+- 新しいスタイルのプロジェクトに就き適性を感じ始める。
+  - 転職に向けて業界研究をスタート
+- 初めて[関西PHP勉強会](https://phpkansai.connpass.com/event/388908/)へ潜入、視座が広がった
+- JAWS-UG沖縄でAgentCoreのハンズオンに参加
+  - 沖縄は一軒家を丸々貸し切って楽しい夜（すぐ寝たけど）を過ごした
+  - 帰った日にまた[勉強会](https://nakanoshima-dev.connpass.com/event/389208/)に行くなど、ベースバイタルが高くなってきた
 - カンピロバクター罹患、ゴールデンウィークが潰れる
 
 ### 5月
 
-- AWS Community Builders Meetup、母校での登壇、AWS麻雀のイベント
+- [【関西開催】AWS Community Builders Meetup 2026 - connpass](https://kansai-cbs.connpass.com/event/390770/)開催
+  - CBsになったことで正式に運営メンバーにジョイン
+- 母校での登壇
+- AWS麻雀のイベント
 - 中之島会第5回とKyotoLTを開催
-- クラウドネイティブ会議へ参加、楽しい、大学の時の友人とめっちゃあった
+- クラウドネイティブ会議へ参加
+  - 楽しい、大学の時の友人とめっちゃあった
 - また大学で登壇
-- ララベルライブジャパンも行った
-- ジュニチャンの時より東京出張が増えた
+- Laravel Live Japanも行った
+- 新しいスタイルのプロジェクトにより東京出張がだいぶ増えた
+  - ジュニチャンの時より多いね
+- AWS Jr.Championsの任期が終わった
 
 ### 6月
 
 - AWS Serverless Application Repositoryを試す
-- AWS Summit Japanの振り返りや学校での登壇
-- AWS Summit Japanで様々な出会いがあり、転職を後押しされた
+- AWS Summit Japan
+  - 様々な出会いがあり転職を後押しされた
+  - 色々悔しくて泣いた
 - AWS麻雀の活動が広がった
+  - 企業で開催するなど
 - めちゃくちゃ本を読むようになった
+  - プリミティブをより深く知ろうという意図
 
 ### 7月
 
 - JAWS福井行った
-- AWS Summit Japanの振り返りや[AWS CDK Conference Japan](https://www.seeds-std.co.jp/blog/creators/2026-07-22-3a5726ec-d8cd-800d-b22f-fc21eb4a05dd/)で登壇・発信
+- AWS Summit Japanの振り返り
+- [AWS CDK Conference Japan](https://www.seeds-std.co.jp/blog/creators/2026-07-22-3a5726ec-d8cd-800d-b22f-fc21eb4a05dd/)で登壇・発信
+  - CDKクイズで優勝する
+  - なぜか東京タワーの麓で飲み明かす
 - フィジカルAIや、Terraform標準の組織でAWS CDKを使う方法を発信
-- 車のバッテリーが上がって初JAF、オルタネーターを動かすためにひぃひぃ頑張りながらそのまま車工場へ
+- 車のバッテリーが上がって初JAF
+  - オルタネーターを動かすためにひぃひぃ頑張りながらそのまま車工場へ
 - 名古屋でAWS麻雀へ
 - 本格的に選考開始
-- CDKクイズで優勝する
-なぜか東京タワーの麓で飲み明かす
-音ジェネ周年
 
 ### 8月
 
@@ -160,13 +182,19 @@ title: '2026年の振り返り'
 ### 10月
 
 - 社内登壇と[AWS Community Builders Meetup Kyushu](/posts/tokyo-fukuoka-sapporo-trip/)
-- 仕事の区切りと[転職に向けた準備](/posts/resignation-and-next-challenge/)
+- 一級船舶免許の講習へ行き始める
+- 退職！
+  - 夏休みが始まる
+    - 静岡旅行
+    - 東京→福岡→札幌限界旅行
+  - [転職に向けた準備](/posts/resignation-and-next-challenge/)
 - 結婚もした
 
 ### 11月
 
 - [JAWS FESTA 2026 in AKITA](https://jawsfesta2026.jaws-ug.jp/)に実行委員として参加し、[AWS麻雀大会](https://jawsfesta2026.jaws-ug.jp/omatsuri)にも関わった
-- Architecture ConferenceやNeuron re:Capにも参加
+- 松阪市にもいった
+- Architecture Conferenceに参加
 - re:Inventの事前勉強会や中之島会第7回を開催
 
 ### 12月
@@ -176,6 +204,15 @@ title: '2026年の振り返り'
 - Cloudflareのイベントにも参加
 
 ## 活動ログの数字
+
+```mermaid
+xychart-beta
+    title "2026年 場所別宿泊数"
+    x-axis ["東京", "北海道", "ラスベガス", "千葉", "鹿児島", "秋田", "静岡", "愛知", "沖縄", "茨城", "神奈川", "福井", "三重", "福岡"]
+    y-axis "泊数" 0 --> 15
+    bar [14, 6, 5, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1]
+```
+
 
 [output.jsonl](https://github.com/mu7889yoon/mu7889yoon.github.io/blob/main/static/data/output.jsonl)に記録された11月17日までの件数です。同じイベントが複数カテゴリに記録される場合があるため、実際の登壇数や活動数とは分けて扱います。
 
