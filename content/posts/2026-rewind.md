@@ -39,8 +39,10 @@ title: '2026年の振り返り'
   - おそらく達成、技術記事とは言ってないのでね
 - OSSコントリビュート10件
   - 2件。AIによってコントリビュートが変化する中で、件数を目標にしたことが失敗
+
 - 登壇12回
-  - 
+  -
+
 - TBA（エクササイズ系）
   - アイデアを他の人に渡した、
 - stately.aslを公開
@@ -86,9 +88,10 @@ title: '2026年の振り返り'
 - [ECSをALBなしでお得に使いたいやん？](/posts/alb-less-ecs/)がバズる
   - <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">みなさんご存知かもですが、「ALBなしECS」などで検索しても、CloudMapを使う構成に辿り着けなかったため、記事書きました
 
-https://t.co/3ZHUfYCyYQ</p>&mdash; よ〜ん (@Tesla_yoon) <a href="https://x.com/Tesla_yoon/status/2010012498494403017?ref_src=twsrc%5Etfw">January 10, 2026</a></blockquote>
+<https://t.co/3ZHUfYCyYQ></p>&mdash; よ〜ん (@Tesla_yoon) <a href="https://x.com/Tesla_yoon/status/2010012498494403017?ref_src=twsrc%5Etfw">January 10, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
     - 自分の中だけで留めておくのってよくないなと反省
+
 - [AWS CDKにコントリビュートしてみた](https://www.seeds-std.co.jp/blog/creators/contributing-to-aws-cdk/)
 - 母校で登壇
 - [ec2SumTImeoutEnabledの謎に迫る // よ〜んの雑記](https://mu7889yoon.github.io/posts/approaching-the-mystery-of-ec2sumtimeoutenabled/)
@@ -198,20 +201,23 @@ https://t.co/3ZHUfYCyYQ</p>&mdash; よ〜ん (@Tesla_yoon) <a href="https://x.co
 - [IAM Roles AnywhereでIAMアクセスキーを撲滅する](https://mu7889yoon.github.io/posts/eliminating-iam-access-keys-with-iam-roles-anywhere/)
   -　<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">IAM ユーザー、アクセスキーを撲滅しました（今マジでゼロです）
 
-https://t.co/VJfv8NsmYj</p>&mdash; よ〜ん (@Tesla_yoon) <a href="https://x.com/Tesla_yoon/status/2075601939333833186?ref_src=twsrc%5Etfw">July 10, 2026</a></blockquote>
+<https://t.co/VJfv8NsmYj></p>&mdash; よ〜ん (@Tesla_yoon) <a href="https://x.com/Tesla_yoon/status/2075601939333833186?ref_src=twsrc%5Etfw">July 10, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
-  - これもちょいバズ
+
+- これもちょいバズ
 - [噂の「AWS麻雀」 がコラボスタイルにやってきた！みんなで遊んで学びませんか？](https://collabostyle.connpass.com/event/399915/)
   - AWS麻雀、名古屋進出！初名古屋登壇でもある
-- [AWS CDK Conference Japan 2026]((https://jawsug-cdk.com/cdkconf2026/)で登壇
+- [AWS CDK Conference Japan 2026]((<https://jawsug-cdk.com/cdkconf2026/)で登壇>
   - [Terraform標準の組織で AWS CDKをどう使うか](https://speakerdeck.com/mu7889yoon/how-to-use-aws-cdk-in-an-organization-that-has-standardized-on-terraform)
     - 初めてプロポーザル出して採択
       - しっかりした学びを共有できた
   - <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Terraformの会社で働いてる人！？
- #cdkconf2026 https://t.co/VLL7JUC3Fr</p>&mdash; ふくち (@har1101mony) <a href="https://x.com/har1101mony/status/2078430805274382816?ref_src=twsrc%5Etfw">July 18, 2026</a></blockquote>
+
+ #cdkconf2026 <https://t.co/VLL7JUC3Fr></p>&mdash; ふくち (@har1101mony) <a href="https://x.com/har1101mony/status/2078430805274382816?ref_src=twsrc%5Etfw">July 18, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
     - CDKクイズで優勝するなど、
-  - なぜか東京タワーの麓で飲み明かす
+
+- なぜか東京タワーの麓で飲み明かす
 - [Raycast Meetup Japan @ Kansai #0](https://raycast-osaka.connpass.com/event/395753/)を開催
   - Raycastという超便利ツールの関西支部を初開催
 - 車のバッテリーが上がって初JAF
@@ -233,9 +239,10 @@ https://t.co/VJfv8NsmYj</p>&mdash; よ〜ん (@Tesla_yoon) <a href="https://x.co
 ## 2026年9月
 
 -　[JAWS SONIC & MIDNIGHT JAWS 2026 — THE MARATHON](https://jawssonic2026.jaws-ug.jp/)に実行委員として参加
-  - [AWS版 朝からそれ正解 - YouTube](https://www.youtube.com/watch?v=Jqmdbrgu3Ao)
+
+- [AWS版 朝からそれ正解 - YouTube](https://www.youtube.com/watch?v=Jqmdbrgu3Ao)
 -　All Builders Welcome Grantの採択
-  - 転職の関係でre:Inventを諦めていたが、行けることに
+- 転職の関係でre:Inventを諦めていたが、行けることに
 - [【関西開催】Amazon Quick & Kiro Festival!!](https://kansai-cbs.connpass.com/event/402868/)運営と登壇
 - [ServerlessDays Tokyo 2026](https://serverless.connpass.com/event/371637/)で登壇
   - プロポーザル採択されて登壇
@@ -251,7 +258,6 @@ https://t.co/VJfv8NsmYj</p>&mdash; よ〜ん (@Tesla_yoon) <a href="https://x.co
     - もっと遊んで欲しいという思いから、貸出用の牌の作成や貸出フォームをつくる
 -　[【AWS大喜利】こんなアーキテクチャは嫌だ！ 〜コスト編〜](https://champ-connect.connpass.com/event/405081/)
   - 初のオンライン登壇、めちゃくちゃビビっていたが、淡々と喋るスタイルであればやれないことはないなと気づいた。
-
 
 ## 2026年10月
 
