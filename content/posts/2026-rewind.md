@@ -64,7 +64,6 @@ title: '2026年の振り返り'
   - 一瞬やろうと思ったが、多忙すぎたためキャンセル
     - 未達
 
-
 ### 資格
 
 - AWS Certified DevOps Engineer - Professional
@@ -308,7 +307,6 @@ title: '2026年の振り返り'
 - [AWS AIチップ re:Invent 2026振り返り＆Physical AIハンズオン](https://neuron-community.connpass.com/event/413664/)の開催
 - [JAWS-UG Presents - AI Builders Day 2026 - connpass](https://jawsug.connpass.com/event/401200/)に当日サポーターとして参加
 
-
 | | |
 | - | - | - |
 | 社外登壇 | 23 | |
@@ -322,7 +320,6 @@ title: '2026年の振り返り'
 | コミュニティ運営 | 15 |
 | その他 | 2 | AWS麻雀など |
 | **合計** | **116** | |
-
 
 ## 個人的に見てみたかったデータ
 
