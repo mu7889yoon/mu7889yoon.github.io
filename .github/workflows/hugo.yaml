@@ -3,6 +3,8 @@ on:
   push:
     branches:
       - main
+  schedule:
+    - cron: '15 15 * * *' # 00:15 JST (GitHub Actions uses UTC)
   workflow_dispatch:
 permissions:
   contents: write
