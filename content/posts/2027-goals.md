@@ -25,7 +25,7 @@ title: '2027年の抱負'
 ## 資格
 
 - TOEIC 800点を目指す
-- DevOps Professional 
+- DevOps Professional
 - Terraform 資格
 
 ## 身体
