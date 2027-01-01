@@ -244,7 +244,7 @@ title: '2026年の振り返り'
   * なぜか運営
 * [サーカスLT会 #1 @大阪](https://circus-lt.connpass.com/event/400232/)で登壇
   * JAWS福井での出会いから登壇、2026 JCが後悔しないTipsを授けれたつもり
--　[第49回 JAWS-UG札幌勉強会 in 旭川](https://jawsug-sapporo.connpass.com/event/401165/)で登壇
+* [第49回 JAWS-UG札幌勉強会 in 旭川](https://jawsug-sapporo.connpass.com/event/401165/)で登壇
   * 関西+関東のメンバーで北海道へ、旅行をかねた登壇スタイルにハマり始める
     * 同行していたメンバーとめちゃくちゃ仲良くなって最高の旅だった
   * 北海道で初登壇！これで北は北海道、南は沖縄と言える状態に（）
